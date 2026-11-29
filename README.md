@@ -4,7 +4,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=180&section=header" width="100%" alt="Header Wave" />
 
-  <!-- Animated Typewriter Header -->
+  <!--- Animated Typewriter Header --->
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Ashwini;Computer+Science+Engineering+Student;Aspiring+Agentic+AI+Engineer;Machine+Learning+%7C+AI+Enthusiast;Exploring+Generative+%26+Agentic+AI;Building+Intelligent+Systems" alt="Typing SVG" />
