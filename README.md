@@ -10,6 +10,6 @@ Learning through building.
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,ml,dl,git,github&theme=dark" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,git,github&theme=dark" alt="Tech Stack" />
 
 </div>
